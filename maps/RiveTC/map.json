@@ -1,0 +1,58 @@
+{
+    "code":  "RiveTC",
+    "title":  "River Mall 3v3",
+    "authors":  [
+                    "Ubisoft",
+                    "dro"
+                ],
+    "description":  "A 3v3 version of River Mall.",
+    "recommendedPlayers":  6,
+    "revision":  1,
+    "updated":  "2026-11-29",
+    "archive":  {
+                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/RiveTC-r1/RiveTC-r1.zip",
+                    "size":  10243145,
+                    "sha256":  "4c92753f167839f5df430085c35b2b70ed28aba528bf9f4be403550086beff2e"
+                },
+    "files":  [
+                  {
+                      "path":  "Packages/Maps/RiveTC.sdc",
+                      "size":  1851593,
+                      "sha256":  "e4d48bfbe71c5a1aee3aa451f21c987ddeb00be211ae3d116c9d31743e2d5b7b"
+                  },
+                  {
+                      "path":  "Packages/MapsEd/RiveTC.sdc",
+                      "size":  2618722,
+                      "sha256":  "39663aa7e9d72f3830aa953c430b0f8cc5c6c854d5ff04f2fe0bb5dca9a19e80"
+                  },
+                  {
+                      "path":  "Packages/Sounds/Amb_RiveTC.uax",
+                      "size":  296,
+                      "sha256":  "51ede99280a61faae3355ccef04b627c7eb3684f3bbd999aa8f764c74933142b"
+                  },
+                  {
+                      "path":  "Packages/Sounds/RiveTC.uas",
+                      "size":  5644940,
+                      "sha256":  "3cf9c76e072a68a8f5b7f4ddc6472756949de480e955606bc2a004dad7bc3b20"
+                  },
+                  {
+                      "path":  "Packages/StaticMeshes/RiveTC_STM.usx",
+                      "size":  11278,
+                      "sha256":  "f118304ed70c94c677a4ff01b21a0369d756a21800e7be7732776f4534608961"
+                  },
+                  {
+                      "path":  "Packages/Textures/RiveTC_TXT.utx",
+                      "size":  89042,
+                      "sha256":  "5ebae4ecc7688341ead01cde78c4038d30e3768193f8a3fcd97270378a7befa1"
+                  },
+                  {
+                      "path":  "Packages/Textures/RiveTC-i.utc",
+                      "size":  189535,
+                      "sha256":  "5a591c59dfecb69a13bbc1373a1b6d142cd399665c08997c15f8b2d3e705da2d"
+                  }
+              ],
+    "playlists":  [
+                      "3v3"
+                  ],
+    "variant":  "3v3"
+}
