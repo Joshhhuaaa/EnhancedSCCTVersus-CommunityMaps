@@ -1,7 +1,7 @@
-2a350904e3f03e1bcb08819b6b7e52c59b79e1c193cb1192a5a956f8b0413b9187f897b40f6f1f982f61436df6bff9c7e4fdd9d805db5b0ff40803677a3b6951
+ee9afe248c848ca2a654bad2df0d640796beb197256732185020ee3fb50ff85bbe61dfe5983b79d04e8cbf681f2af47a4e8b85dfd1edabf9373f2387fe8d2100
 {
     "schema":  1,
-    "serial":  30,
+    "serial":  31,
     "maps":  [
                  {
                      "code":  "ArcaT",
@@ -121,7 +121,8 @@
                                ],
                      "official":  false,
                      "playlists":  [
-                                       "Extended"
+                                       "Extended",
+                                       "Merc Deathmatch"
                                    ],
                      "variant":  "",
                      "preview":  {
