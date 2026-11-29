@@ -6,23 +6,23 @@
                 ],
     "description":  "An arcade of chaotic matters",
     "recommendedPlayers":  6,
-    "revision":  1,
-    "updated":  "2026-11-23",
+    "revision":  2,
+    "updated":  "2026-11-29",
     "archive":  {
-                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/ArcaT-r1/ArcaT-r1.zip",
-                    "size":  8704065,
-                    "sha256":  "30366d659ebc1cdce0af0c8be4bf4b8a4e35a44ce4f97dbd23a7961d64be5b64"
+                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/ArcaT-r2/ArcaT-r2.zip",
+                    "size":  8704373,
+                    "sha256":  "6a99cfddb5899a175afd8de1d9c7dd0fae04a3c45277625d7c5a498c9c8f9c9f"
                 },
     "files":  [
                   {
                       "path":  "Packages/Maps/ArcaT.sdc",
-                      "size":  361772,
-                      "sha256":  "cd10cf7b6309bc85da77a1e472f8f14215e6b57145ae209796d5026450a8ec63"
+                      "size":  361969,
+                      "sha256":  "9656ac18c32ef0d00ce902fd561200588d989eea9bf97132df20f7d98c263104"
                   },
                   {
                       "path":  "Packages/MapsEd/ArcaT.sdc",
-                      "size":  466021,
-                      "sha256":  "6fcde3a4c6e29b8b0d470ba69067b770c50bed1b6c581f131adf1d3d847624ce"
+                      "size":  466533,
+                      "sha256":  "b65346dbc32a6c510912a6482c5517386b3faed63891ee966a91b0e71333183a"
                   },
                   {
                       "path":  "Packages/Sounds/Amb_Arcade.uax",
