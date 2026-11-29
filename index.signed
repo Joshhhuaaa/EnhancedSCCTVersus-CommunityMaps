@@ -1,7 +1,7 @@
-95fa63d460665549ff00b1182fb45aac3ba6ede73728d5f2ad2ba4531934f759ca8998dcceae4552e2405db117e76539c7400edc7b3b6d4e857d1697223d7c2d
+2a350904e3f03e1bcb08819b6b7e52c59b79e1c193cb1192a5a956f8b0413b9187f897b40f6f1f982f61436df6bff9c7e4fdd9d805db5b0ff40803677a3b6951
 {
     "schema":  1,
-    "serial":  29,
+    "serial":  30,
     "maps":  [
                  {
                      "code":  "ArcaT",
@@ -75,23 +75,23 @@
                                      "Joshhhuaaa"
                                  ],
                      "description":  "This upscale nightclub has recently become a meeting point for several high-ranking criminal figures.",
-                     "revision":  1,
-                     "updated":  "2026-11-18",
+                     "revision":  2,
+                     "updated":  "2026-11-29",
                      "archive":  {
-                                     "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/MaisD-r1/MaisD-r1.zip",
-                                     "size":  28537415,
-                                     "sha256":  "fd2ae8061012d2192e90ec65c62c9ca8c7bde31772311992b8adc40483f19be9"
+                                     "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/MaisD-r2/MaisD-r2.zip",
+                                     "size":  28581339,
+                                     "sha256":  "5c5622431ef7ad96eb929dea67e587583d64ef1025ed64e50e03a9e18f901e05"
                                  },
                      "files":  [
                                    {
                                        "path":  "Packages/Maps/MaisD.sdc",
-                                       "size":  1924195,
-                                       "sha256":  "922bf38375935551985c1198c1dcbbe1bf3e1532ac1246dafac1e4849e10b0c0"
+                                       "size":  1939074,
+                                       "sha256":  "bb0a6d4950e8fb5cf99636b3e95165b0cf2851e43f8d743f3253bfca93ce729d"
                                    },
                                    {
                                        "path":  "Packages/MapsEd/MaisD.sdc",
-                                       "size":  2622804,
-                                       "sha256":  "07d44c32761e5af6af169bcb726f752277fed3e2531dc7be61ba692d11025f48"
+                                       "size":  2651299,
+                                       "sha256":  "10190783fca45f860dcb3d6ee92d4a2644de0e276b0a23fd0d1cc6a8d18c7f27"
                                    },
                                    {
                                        "path":  "Packages/Sounds/Amb_Mais.uax",
