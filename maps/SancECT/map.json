@@ -1,0 +1,42 @@
+{
+    "code":  "SancECT",
+    "title":  "Covert Sanctuary 3v3",
+    "authors":  [
+                    "CovertOwl"
+                ],
+    "description":  "A 3v3 version of Covert Sanctuary that adds the Choir Room objective.",
+    "recommendedPlayers":  6,
+    "revision":  1,
+    "updated":  "2026-12-14",
+    "archive":  {
+                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/SancECT-r1/SancECT-r1.zip",
+                    "size":  8449327,
+                    "sha256":  "89046823ee0451de5323abbfb830c11f57ff4d769dbb29b2098fccc4d4f2c46a"
+                },
+    "files":  [
+                  {
+                      "path":  "Packages/Maps/SancECT.sdc",
+                      "size":  1775283,
+                      "sha256":  "cace88a6a8249c5025874d961cbb1987233732a9995599095e77efa79ab10e9f"
+                  },
+                  {
+                      "path":  "Packages/MapsEd/SancECT.sdc",
+                      "size":  2268485,
+                      "sha256":  "2134537082ca664aa629b4066a2a106777e948e2058e7eac159cb190dc1ccae6"
+                  },
+                  {
+                      "path":  "Packages/Sounds/SancECT.uas",
+                      "size":  4319133,
+                      "sha256":  "0f0ca36d61cac5a3843a0b77233c2201a1f17a06c8f09519429c39db31d0c9c0"
+                  },
+                  {
+                      "path":  "Packages/Textures/SancECT-i.utc",
+                      "size":  156903,
+                      "sha256":  "589d0ba079c2d3afb8e3511045507951b959e95eb8fbd8327c6857cc10fd3de4"
+                  }
+              ],
+    "playlists":  [
+                      "3v3"
+                  ],
+    "variant":  "Covert"
+}
