@@ -7,23 +7,23 @@
                 ],
     "description":  "A 3v3 version of River Mall.",
     "recommendedPlayers":  6,
-    "revision":  1,
-    "updated":  "2026-11-29",
+    "revision":  2,
+    "updated":  "2026-12-23",
     "archive":  {
-                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/RiveTC-r1/RiveTC-r1.zip",
-                    "size":  10243145,
-                    "sha256":  "4c92753f167839f5df430085c35b2b70ed28aba528bf9f4be403550086beff2e"
+                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/RiveTC-r2/RiveTC-r2.zip",
+                    "size":  11448628,
+                    "sha256":  "b12d6bc92cfab6af85c4bde74ed07e3aeb3b16e0ce2ae93da4f9a67f06e596d4"
                 },
     "files":  [
                   {
                       "path":  "Packages/Maps/RiveTC.sdc",
-                      "size":  1851593,
-                      "sha256":  "e4d48bfbe71c5a1aee3aa451f21c987ddeb00be211ae3d116c9d31743e2d5b7b"
+                      "size":  2541821,
+                      "sha256":  "30e8ab77497853bd27e6e1cb873443bfec8044ff0aa32a2e37d4c3434ce73b97"
                   },
                   {
                       "path":  "Packages/MapsEd/RiveTC.sdc",
-                      "size":  2618722,
-                      "sha256":  "39663aa7e9d72f3830aa953c430b0f8cc5c6c854d5ff04f2fe0bb5dca9a19e80"
+                      "size":  3455155,
+                      "sha256":  "76368c6054d08b087b6ee67f20447b373f711e05d47bf59a37cf31c5cdb75028"
                   },
                   {
                       "path":  "Packages/Sounds/Amb_RiveTC.uax",
@@ -32,8 +32,8 @@
                   },
                   {
                       "path":  "Packages/Sounds/RiveTC.uas",
-                      "size":  5644940,
-                      "sha256":  "3cf9c76e072a68a8f5b7f4ddc6472756949de480e955606bc2a004dad7bc3b20"
+                      "size":  5339809,
+                      "sha256":  "fcef9784fbfb75b8701dec72ea95e1cda411d126016a1e34be2aaa5d93c845d5"
                   },
                   {
                       "path":  "Packages/StaticMeshes/RiveTC_STM.usx",
@@ -47,8 +47,8 @@
                   },
                   {
                       "path":  "Packages/Textures/RiveTC-i.utc",
-                      "size":  189535,
-                      "sha256":  "5a591c59dfecb69a13bbc1373a1b6d142cd399665c08997c15f8b2d3e705da2d"
+                      "size":  189526,
+                      "sha256":  "aa4b1b3c54393f0a9972ae76dc9df9b38e6a3eac7311062819e1e97c9d300aa2"
                   }
               ],
     "playlists":  [

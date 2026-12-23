@@ -1,7 +1,7 @@
-afb25c74e0b26386d846db5905054a8ac316daba7502ce68e4bb28d52658a3f2c2aa9c5f4ca2ea358f82c73ffdbbb2c3af6b953705dc78f75499760604dca520
+f024acb9a204aa7865ad2e5caaa9febdf504f116956319705ec9a4b91ba484a235fa7f66a5f42c4e75e6927bdd2f14039583ee37a39c62bec28768812fe15962
 {
     "schema":  1,
-    "serial":  32,
+    "serial":  35,
     "maps":  [
                  {
                      "code":  "ArcaT",
@@ -75,23 +75,23 @@ afb25c74e0b26386d846db5905054a8ac316daba7502ce68e4bb28d52658a3f2c2aa9c5f4ca2ea35
                                      "Joshhhuaaa"
                                  ],
                      "description":  "This upscale nightclub has recently become a meeting point for several high-ranking criminal figures.",
-                     "revision":  2,
-                     "updated":  "2026-11-29",
+                     "revision":  3,
+                     "updated":  "2026-12-23",
                      "archive":  {
-                                     "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/MaisD-r2/MaisD-r2.zip",
-                                     "size":  28581339,
-                                     "sha256":  "5c5622431ef7ad96eb929dea67e587583d64ef1025ed64e50e03a9e18f901e05"
+                                     "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/MaisD-r3/MaisD-r3.zip",
+                                     "size":  28831711,
+                                     "sha256":  "5fe24674d8b6a0c875d16ddd648ea7ba580721ca93f3802ef38190d1db724450"
                                  },
                      "files":  [
                                    {
                                        "path":  "Packages/Maps/MaisD.sdc",
-                                       "size":  1939074,
-                                       "sha256":  "bb0a6d4950e8fb5cf99636b3e95165b0cf2851e43f8d743f3253bfca93ce729d"
+                                       "size":  2012485,
+                                       "sha256":  "4cc22d965ff0ff4102c03a4f79923976feb2ec8ac2dea408b3c032178c4fe5db"
                                    },
                                    {
                                        "path":  "Packages/MapsEd/MaisD.sdc",
-                                       "size":  2651299,
-                                       "sha256":  "10190783fca45f860dcb3d6ee92d4a2644de0e276b0a23fd0d1cc6a8d18c7f27"
+                                       "size":  2775673,
+                                       "sha256":  "1c3953e6cab3b9b70703317316aec0cc165958ad7ccb27a1725a1bfed41d0ae9"
                                    },
                                    {
                                        "path":  "Packages/Sounds/Amb_Mais.uax",
@@ -110,13 +110,13 @@ afb25c74e0b26386d846db5905054a8ac316daba7502ce68e4bb28d52658a3f2c2aa9c5f4ca2ea35
                                    },
                                    {
                                        "path":  "Packages/Textures/MaisD-i.utc",
-                                       "size":  230628,
-                                       "sha256":  "8d94c2ef5466c211850e6290bb2e8e82217065a0a988e6e89bcc88d0fbb3d1ed"
+                                       "size":  230722,
+                                       "sha256":  "288f49d196908a90a11a1a8452a0e9a3e18f583417ce73e785da8578bd058caf"
                                    },
                                    {
                                        "path":  "Packages/Textures/Maisonette_TXT.utx",
-                                       "size":  24354242,
-                                       "sha256":  "ab0a6b609374fe569e2d29b429edb73db2db6d3963dfc45fb9553d2eb0affe54"
+                                       "size":  24456208,
+                                       "sha256":  "0db32e5768158cddf61071ebe8d45bf13124e7c194378a63f84a8fc41499f368"
                                    }
                                ],
                      "official":  false,
@@ -133,6 +133,75 @@ afb25c74e0b26386d846db5905054a8ac316daba7502ce68e4bb28d52658a3f2c2aa9c5f4ca2ea35
                      "recommendedPlayers":  4
                  },
                  {
+                     "code":  "PrisD",
+                     "title":  "Prison",
+                     "authors":  [
+                                     "Enhanced SCCT Versus"
+                                 ],
+                     "description":  "Prison, included with Enhanced SCCT Versus.",
+                     "revision":  1,
+                     "updated":  "2026-12-23",
+                     "archive":  {
+                                     "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/PrisD-r1/PrisD-r1.zip",
+                                     "size":  45437923,
+                                     "sha256":  "411510337c82fc2df04ec98248649794f317be46ff37587545a86981391de41f"
+                                 },
+                     "files":  [
+                                   {
+                                       "path":  "Packages/Maps/PrisD.sdc",
+                                       "size":  3265978,
+                                       "sha256":  "ececdab38f78538a7fba508577fe297789728332c6a017d811e2d4c2b8f7b2fe",
+                                       "shipped":  "f4296f029f101e872ac5902e05cf0c23e80dd530d3000d2d262f2cd4b5e484f9"
+                                   },
+                                   {
+                                       "path":  "Packages/MapsEd/PrisD.sdc",
+                                       "size":  4695788,
+                                       "sha256":  "f96627c7a31241d9b1fc6b8543179e5cd6728deb4fe3a78c04592682431e07a9"
+                                   },
+                                   {
+                                       "path":  "Packages/Sounds/Amb_Penitentiary.uax",
+                                       "size":  3827532,
+                                       "sha256":  "9f4ccac200280950b9fbaec3da0ee8686b8197b39cb5c22e3f0d1038c2e465b6",
+                                       "shipped":  "9f4ccac200280950b9fbaec3da0ee8686b8197b39cb5c22e3f0d1038c2e465b6"
+                                   },
+                                   {
+                                       "path":  "Packages/Sounds/PrisD.uas",
+                                       "size":  11493040,
+                                       "sha256":  "7d756eb2148518a48e1a78006d6b305aee2da45b2cdddec037835c46df40466c",
+                                       "shipped":  "7d756eb2148518a48e1a78006d6b305aee2da45b2cdddec037835c46df40466c"
+                                   },
+                                   {
+                                       "path":  "Packages/StaticMeshes/Penitentiary_STM.usx",
+                                       "size":  15407689,
+                                       "sha256":  "7b3369db9b5c0f54d8f7ac712439cad3600e83ccd831326dd3caeb98950c6033",
+                                       "shipped":  "30138dfc0156b2bcef81fd183b64f5595f99c48f5b945cf9ba5fafdb31f83583"
+                                   },
+                                   {
+                                       "path":  "Packages/Textures/Penitentiary_TXT.utx",
+                                       "size":  34567380,
+                                       "sha256":  "4d2301d6688d2e8cc4613da195deda3626dbee141815fbe119d712cb4bb847c0",
+                                       "shipped":  "c8112d16c3a7edf5c85ffe198bfb37cf48a91b8ba0f38df483178761535ae37a"
+                                   },
+                                   {
+                                       "path":  "Packages/Textures/PrisD-i.utc",
+                                       "size":  171197,
+                                       "sha256":  "be33eefc8022bd3844b3cec7ee4d041e8a207b53aafe0e32c2b7244e3b6ae91b",
+                                       "shipped":  "be33eefc8022bd3844b3cec7ee4d041e8a207b53aafe0e32c2b7244e3b6ae91b"
+                                   }
+                               ],
+                     "official":  true,
+                     "playlists":  [
+
+                                   ],
+                     "variant":  "",
+                     "preview":  {
+                                     "url":  "",
+                                     "size":  0,
+                                     "sha256":  ""
+                                 },
+                     "recommendedPlayers":  4
+                 },
+                 {
                      "code":  "RiveTC",
                      "title":  "River Mall 3v3",
                      "authors":  [
@@ -140,23 +209,23 @@ afb25c74e0b26386d846db5905054a8ac316daba7502ce68e4bb28d52658a3f2c2aa9c5f4ca2ea35
                                      "dro"
                                  ],
                      "description":  "A 3v3 version of River Mall.",
-                     "revision":  1,
-                     "updated":  "2026-11-29",
+                     "revision":  2,
+                     "updated":  "2026-12-23",
                      "archive":  {
-                                     "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/RiveTC-r1/RiveTC-r1.zip",
-                                     "size":  10243145,
-                                     "sha256":  "4c92753f167839f5df430085c35b2b70ed28aba528bf9f4be403550086beff2e"
+                                     "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/RiveTC-r2/RiveTC-r2.zip",
+                                     "size":  11448628,
+                                     "sha256":  "b12d6bc92cfab6af85c4bde74ed07e3aeb3b16e0ce2ae93da4f9a67f06e596d4"
                                  },
                      "files":  [
                                    {
                                        "path":  "Packages/Maps/RiveTC.sdc",
-                                       "size":  1851593,
-                                       "sha256":  "e4d48bfbe71c5a1aee3aa451f21c987ddeb00be211ae3d116c9d31743e2d5b7b"
+                                       "size":  2541821,
+                                       "sha256":  "30e8ab77497853bd27e6e1cb873443bfec8044ff0aa32a2e37d4c3434ce73b97"
                                    },
                                    {
                                        "path":  "Packages/MapsEd/RiveTC.sdc",
-                                       "size":  2618722,
-                                       "sha256":  "39663aa7e9d72f3830aa953c430b0f8cc5c6c854d5ff04f2fe0bb5dca9a19e80"
+                                       "size":  3455155,
+                                       "sha256":  "76368c6054d08b087b6ee67f20447b373f711e05d47bf59a37cf31c5cdb75028"
                                    },
                                    {
                                        "path":  "Packages/Sounds/Amb_RiveTC.uax",
@@ -165,8 +234,8 @@ afb25c74e0b26386d846db5905054a8ac316daba7502ce68e4bb28d52658a3f2c2aa9c5f4ca2ea35
                                    },
                                    {
                                        "path":  "Packages/Sounds/RiveTC.uas",
-                                       "size":  5644940,
-                                       "sha256":  "3cf9c76e072a68a8f5b7f4ddc6472756949de480e955606bc2a004dad7bc3b20"
+                                       "size":  5339809,
+                                       "sha256":  "fcef9784fbfb75b8701dec72ea95e1cda411d126016a1e34be2aaa5d93c845d5"
                                    },
                                    {
                                        "path":  "Packages/StaticMeshes/RiveTC_STM.usx",
@@ -180,8 +249,8 @@ afb25c74e0b26386d846db5905054a8ac316daba7502ce68e4bb28d52658a3f2c2aa9c5f4ca2ea35
                                    },
                                    {
                                        "path":  "Packages/Textures/RiveTC-i.utc",
-                                       "size":  189535,
-                                       "sha256":  "5a591c59dfecb69a13bbc1373a1b6d142cd399665c08997c15f8b2d3e705da2d"
+                                       "size":  189526,
+                                       "sha256":  "aa4b1b3c54393f0a9972ae76dc9df9b38e6a3eac7311062819e1e97c9d300aa2"
                                    }
                                ],
                      "official":  false,

@@ -7,23 +7,23 @@
                 ],
     "description":  "This upscale nightclub has recently become a meeting point for several high-ranking criminal figures.",
     "recommendedPlayers":  4,
-    "revision":  2,
-    "updated":  "2026-11-29",
+    "revision":  3,
+    "updated":  "2026-12-23",
     "archive":  {
-                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/MaisD-r2/MaisD-r2.zip",
-                    "size":  28581339,
-                    "sha256":  "5c5622431ef7ad96eb929dea67e587583d64ef1025ed64e50e03a9e18f901e05"
+                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/MaisD-r3/MaisD-r3.zip",
+                    "size":  28831711,
+                    "sha256":  "5fe24674d8b6a0c875d16ddd648ea7ba580721ca93f3802ef38190d1db724450"
                 },
     "files":  [
                   {
                       "path":  "Packages/Maps/MaisD.sdc",
-                      "size":  1939074,
-                      "sha256":  "bb0a6d4950e8fb5cf99636b3e95165b0cf2851e43f8d743f3253bfca93ce729d"
+                      "size":  2012485,
+                      "sha256":  "4cc22d965ff0ff4102c03a4f79923976feb2ec8ac2dea408b3c032178c4fe5db"
                   },
                   {
                       "path":  "Packages/MapsEd/MaisD.sdc",
-                      "size":  2651299,
-                      "sha256":  "10190783fca45f860dcb3d6ee92d4a2644de0e276b0a23fd0d1cc6a8d18c7f27"
+                      "size":  2775673,
+                      "sha256":  "1c3953e6cab3b9b70703317316aec0cc165958ad7ccb27a1725a1bfed41d0ae9"
                   },
                   {
                       "path":  "Packages/Sounds/Amb_Mais.uax",
@@ -42,13 +42,13 @@
                   },
                   {
                       "path":  "Packages/Textures/MaisD-i.utc",
-                      "size":  230628,
-                      "sha256":  "8d94c2ef5466c211850e6290bb2e8e82217065a0a988e6e89bcc88d0fbb3d1ed"
+                      "size":  230722,
+                      "sha256":  "288f49d196908a90a11a1a8452a0e9a3e18f583417ce73e785da8578bd058caf"
                   },
                   {
                       "path":  "Packages/Textures/Maisonette_TXT.utx",
-                      "size":  24354242,
-                      "sha256":  "ab0a6b609374fe569e2d29b429edb73db2db6d3963dfc45fb9553d2eb0affe54"
+                      "size":  24456208,
+                      "sha256":  "0db32e5768158cddf61071ebe8d45bf13124e7c194378a63f84a8fc41499f368"
                   }
               ],
     "playlists":  [

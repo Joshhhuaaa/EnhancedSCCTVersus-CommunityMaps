@@ -1,0 +1,59 @@
+{
+    "code":  "PrisD",
+    "title":  "Prison",
+    "authors":  [
+                    "Enhanced SCCT Versus"
+                ],
+    "description":  "Prison, included with Enhanced SCCT Versus.",
+    "recommendedPlayers":  4,
+    "revision":  1,
+    "updated":  "2026-12-23",
+    "archive":  {
+                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/PrisD-r1/PrisD-r1.zip",
+                    "size":  45437923,
+                    "sha256":  "411510337c82fc2df04ec98248649794f317be46ff37587545a86981391de41f"
+                },
+    "files":  [
+                  {
+                      "path":  "Packages/Maps/PrisD.sdc",
+                      "size":  3265978,
+                      "sha256":  "ececdab38f78538a7fba508577fe297789728332c6a017d811e2d4c2b8f7b2fe",
+                      "shipped":  "f4296f029f101e872ac5902e05cf0c23e80dd530d3000d2d262f2cd4b5e484f9"
+                  },
+                  {
+                      "path":  "Packages/MapsEd/PrisD.sdc",
+                      "size":  4695788,
+                      "sha256":  "f96627c7a31241d9b1fc6b8543179e5cd6728deb4fe3a78c04592682431e07a9"
+                  },
+                  {
+                      "path":  "Packages/Sounds/Amb_Penitentiary.uax",
+                      "size":  3827532,
+                      "sha256":  "9f4ccac200280950b9fbaec3da0ee8686b8197b39cb5c22e3f0d1038c2e465b6",
+                      "shipped":  "9f4ccac200280950b9fbaec3da0ee8686b8197b39cb5c22e3f0d1038c2e465b6"
+                  },
+                  {
+                      "path":  "Packages/Sounds/PrisD.uas",
+                      "size":  11493040,
+                      "sha256":  "7d756eb2148518a48e1a78006d6b305aee2da45b2cdddec037835c46df40466c",
+                      "shipped":  "7d756eb2148518a48e1a78006d6b305aee2da45b2cdddec037835c46df40466c"
+                  },
+                  {
+                      "path":  "Packages/StaticMeshes/Penitentiary_STM.usx",
+                      "size":  15407689,
+                      "sha256":  "7b3369db9b5c0f54d8f7ac712439cad3600e83ccd831326dd3caeb98950c6033",
+                      "shipped":  "30138dfc0156b2bcef81fd183b64f5595f99c48f5b945cf9ba5fafdb31f83583"
+                  },
+                  {
+                      "path":  "Packages/Textures/Penitentiary_TXT.utx",
+                      "size":  34567380,
+                      "sha256":  "4d2301d6688d2e8cc4613da195deda3626dbee141815fbe119d712cb4bb847c0",
+                      "shipped":  "c8112d16c3a7edf5c85ffe198bfb37cf48a91b8ba0f38df483178761535ae37a"
+                  },
+                  {
+                      "path":  "Packages/Textures/PrisD-i.utc",
+                      "size":  171197,
+                      "sha256":  "be33eefc8022bd3844b3cec7ee4d041e8a207b53aafe0e32c2b7244e3b6ae91b",
+                      "shipped":  "be33eefc8022bd3844b3cec7ee4d041e8a207b53aafe0e32c2b7244e3b6ae91b"
+                  }
+              ]
+}
