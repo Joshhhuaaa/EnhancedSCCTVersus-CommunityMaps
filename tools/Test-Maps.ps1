@@ -4,6 +4,8 @@ $ErrorActionPreference = 'Stop'
 
 $problems = New-Object System.Collections.Generic.List[string]
 $prohibited = Get-Prohibited
+$official = Get-Official
+$shippedMaps = Get-ShippedMaps
 $owners = New-Object 'System.Collections.Generic.Dictionary[string,string]' ([StringComparer]::OrdinalIgnoreCase)
 
 foreach ($folder in Get-MapFolders) {
@@ -22,7 +24,7 @@ foreach ($folder in Get-MapFolders) {
         continue
     }
     $map = Read-MapJson $mapJson
-    foreach ($problem in @(Test-MapEntry $map $folder.Name $prohibited)) {
+    foreach ($problem in @(Test-MapEntry $map $folder.Name $prohibited $shippedMaps.ContainsKey($folder.Name))) {
         $problems.Add("maps/$($folder.Name): $problem")
     }
     foreach ($file in @($map.files)) {
@@ -41,7 +43,6 @@ foreach ($folder in Get-MapFolders) {
 }
 
 $mapCodes = @(Get-MapFolders | ForEach-Object { $_.Name })
-$official = Get-Official
 foreach ($code in $official) {
     if ($mapCodes -notcontains $code) {
         $problems.Add("official.txt lists $code, which has no folder in maps/")

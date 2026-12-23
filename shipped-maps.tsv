@@ -1,0 +1,75 @@
+# Details for each map that ships with Enhanced: code, title, recommended players (both teams). Publish-Map.ps1 makes the
+# first map.json of a shipped map from its line here.
+AquaD	Aquarius	4
+AquaE	Enhanced Aquarius	4
+AquaT	Enhanced Aquarius 3v3	6
+BankD	Bank	4
+BankP	Phoenix's Bank	4
+CineE	Enhanced Cinema	4
+CineS	Enhanced Cinema Sabotage	4
+CineU	UMP Cinema	4
+ClarD	Clarity Soft	4
+ClubD	Club House	4
+ClubE	Enhanced Club House	4
+ClubS	Shadow House	4
+ClubT	Enhanced Club House 3v3	6
+CpusS	Snake Cpusa	4
+DeftD	Deftech Belew	4
+DeftS	Snake Deftech Belew	4
+FactD	Factory	4
+FactE	Enhanced Factory	4
+FactP	Phoenix's Factory	4
+FactT	Enhanced Factory 3v3	6
+GhosS	Snake Ghost Town	4
+KrauE	Enhanced Krauser Lab	4
+KrauU	UMP Krauser Lab	4
+MissD	Missile Strike	4
+MissE	Enhanced Missile Strike	4
+MissP	Phoenix's Missile Strike	4
+MounE	Enhanced Mount Hospital	4
+MounS	Enh Mount Hospital Sabo	4
+MounU	UMP Mount Hospital	4
+MuseD	Museum	4
+MuseE	Enhanced Museum	4
+MuseT	Museum 3v3	6
+OffsD	Offshore Oilrig	4
+OrphD	Orphanage	4
+OrphE	Enhanced Orphanage	4
+OrphS	PS2 Orphanage	4
+OrphT	Enhanced Orphanage 3v3	6
+PanaD	Panama Bank	4
+PanaS	Snake Panama Bank	4
+PolaD	Polar Base	4
+PolaE	Enhanced Polar Base	4
+PolaP	Phoenix's Polar Base	4
+PolaT	Enhanced Polar Base 3v3	6
+PrisD	Prison	4
+PyroD	Pyrocryptic	4
+RiveD	River Mall	4
+RiveE	Enhanced River Mall	4
+RiveP	Phoenix's River Mall	4
+SancD	Sanctuary	4
+SancE	Enhanced Sanctuary	4
+ScheE	Enhanced Schermerhorn	4
+ScheU	UMP Schermerhorn	4
+ShadD	Shadow Moses	4
+ShadP	Phoenix's Shadow Moses	4
+SkysD	Skyscraper	4
+SkysP	Phoenix's Skyscraper	4
+SlauS	Snake Slaughterhouse	4
+StatD	Station	4
+StatE	Enhanced Station	4
+StatS	PS2 Station	4
+SteeD	Steel Squat	4
+SteeE	Enhanced Steel Squat	4
+SteeP	Phoenix's Steel Squat	4
+SteeT	Enhanced Steel Squat 3v3	6
+StroD	Stronghold	4
+TermD	Terminus	4
+VertE	Enhanced Vertigo Plaza	4
+VertU	UMP Vertigo Plaza	4
+VertX	Enh Vertigo Plaza Extraction	4
+WareD	Warehouse	4
+WareP	Phoenix's Warehouse	4
+ZiopD	Zioplex	4
+ZiopS	Zioplex Sabotage	4

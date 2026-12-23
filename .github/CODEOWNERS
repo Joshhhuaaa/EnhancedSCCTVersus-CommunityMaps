@@ -1,6 +1,8 @@
 # Changes to these need an owner's review once branch protection requires code owner reviews.
 /official.txt @Joshhhuaaa
 /prohibited.txt @Joshhhuaaa
+/shipped-files.tsv @Joshhhuaaa
+/shipped-maps.tsv @Joshhhuaaa
 /signing-key.pub @Joshhhuaaa
 /tools/ @Joshhhuaaa
 /.github/ @Joshhhuaaa

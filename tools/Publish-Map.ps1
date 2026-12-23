@@ -2,10 +2,13 @@
 #
 #   tools\Publish-Map.ps1 -NewKey [-HeaderPath <Reloaded.Core\MapIndexSigningKey.h>]   once: creates the key pair
 #   tools\Publish-Map.ps1 -Code FortX -Files <folder laid out like Packages>            every new map or revision
+#   tools\Publish-Map.ps1 -Code AquaE -Files <changed files> -Enhanced <clean Enhanced>  a map Enhanced ships
 #   tools\Publish-Map.ps1 -Code FortX -Upload                                          after testing a -Local revision
 #   tools\Publish-Map.ps1 -Reindex                                                     after editing a map.json or preview.jpg
 #
 # Write maps\<Code>\map.json (code, title, authors, description, recommendedPlayers) before the first publish.
+# A map Enhanced ships (shipped-maps.tsv) doesn't need one: it is made here, and -Enhanced supplies the required files
+# not in -Files. shipped-files.tsv gives the shipped hashes, so Reloaded replaces an untouched shipped copy without backing it up.
 # -Local puts the zip under releases\ instead of a GitHub release, for testing with a local index. -Upload then
 # publishes that same revision to GitHub, so testing it does not cost a revision.
 # The private key can put a map on every player's machine, so keep it out of the repo and back it up offline.
@@ -13,6 +16,7 @@
 param(
     [Parameter(ParameterSetName = 'Publish', Mandatory = $true)][Parameter(ParameterSetName = 'Upload', Mandatory = $true)][string]$Code,
     [Parameter(ParameterSetName = 'Publish', Mandatory = $true)][string]$Files,
+    [Parameter(ParameterSetName = 'Publish')][string]$Enhanced,
     [Parameter(ParameterSetName = 'Publish')][switch]$Local,
     [Parameter(ParameterSetName = 'Upload', Mandatory = $true)][switch]$Upload,
     [Parameter(ParameterSetName = 'Publish')][Parameter(ParameterSetName = 'Upload')][string]$Repo,
@@ -136,13 +140,16 @@ if ($Reindex) {
 
 $mapDir = Join-Path $MapsDir $Code
 $mapJsonPath = Join-Path $mapDir 'map.json'
-if (-not (Test-Path $mapJsonPath)) {
+$shippedMaps = Get-ShippedMaps
+$isShippedMap = $shippedMaps.ContainsKey($Code)
+$isNew = -not (Test-Path $mapJsonPath)
+if ($isNew -and -not $isShippedMap) {
     throw "Write $mapJsonPath first, with code, title, authors, description and recommendedPlayers."
 }
 if (-not (Test-Path $KeyPath)) {
     throw "No private key at $KeyPath."
 }
-$map = Read-MapJson $mapJsonPath
+$map = if ($isNew) { $shippedMaps[$Code] } else { Read-MapJson $mapJsonPath }
 if ([string]$map.code -cne $Code) {
     throw "$mapJsonPath has code '$($map.code)', not '$Code'."
 }
@@ -166,6 +173,13 @@ if ($Upload) {
 }
 
 $prohibited = Get-Prohibited
+$shipped = Get-ShippedFiles
+if ($isShippedMap -and $shipped.Count -eq 0) {
+    throw "shipped-files.tsv is missing. Run tools\Update-Prohibited.ps1 -Install <clean Enhanced> first."
+}
+if ($Enhanced -and -not $isShippedMap) {
+    throw "$Code is not in shipped-maps.tsv, so -Enhanced has nothing to supply."
+}
 $takenNames = New-Object 'System.Collections.Generic.Dictionary[string,string]' ([StringComparer]::OrdinalIgnoreCase)
 foreach ($folder in Get-MapFolders) {
     if ($folder.Name -eq $Code) {
@@ -205,15 +219,44 @@ $packages = foreach ($source in $sources) {
         }
         $name = $Code
     }
-    if ($prohibited.Contains($name)) {
-        throw "$relative has the name of a package Enhanced ships."
+    if ($prohibited.Contains($name) -and -not $isShippedMap) {
+        throw "$relative has the name of a package Enhanced ships. Only a map in shipped-maps.tsv may replace one."
     }
     if ($folder.Searched -and $takenNames.ContainsKey($name)) {
         throw "$relative has the name of a package in $($takenNames[$name])."
     }
     [pscustomobject]@{ Source = $source.FullName; Path = "Packages/$($folder.Folder)/$name$extension"; Name = $name; Searched = $folder.Searched }
 }
+$packages = @($packages)
+if ($isShippedMap) {
+    # Players keep what the last revision gave them, so a file it changed can't fall back to Enhanced's.
+    foreach ($file in @($map.files | Where-Object { $_ -and [string]$_.sha256 -cne [string]$_.shipped })) {
+        if (@($packages | Where-Object { $_.Path -ceq [string]$file.path }).Count -eq 0) {
+            throw "$Code r$($map.revision) changed $($file.path), so $Files must have it too."
+        }
+    }
+    if ($Enhanced) {
+        foreach ($required in Get-RequiredFiles $Code) {
+            if (@($packages | Where-Object { $_.Path -ceq $required }).Count -gt 0 -or -not $shipped.ContainsKey($required)) {
+                continue
+            }
+            $source = Join-Path $Enhanced $required
+            if (-not (Test-Path -LiteralPath $source) -or (Get-Sha256 $source) -cne $shipped[$required].Sha256) {
+                throw "$source is missing or not Enhanced's own. Use a fresh Enhanced download."
+            }
+            $packages += [pscustomobject]@{ Source = (Resolve-Path -LiteralPath $source).Path; Path = $required
+                Name = Get-PackageName $required; Searched = (Get-PackageFolder $required).Searched }
+            Write-Host "Unchanged: $required"
+        }
+    }
+}
 $packages = @($packages | Sort-Object Path)
+foreach ($package in @($packages | Where-Object { $_.Searched -and $shipped.ContainsKey($_.Path) })) {
+    $otherMaps = @($shipped[$package.Path].UsedBy | Where-Object { $_ -ne $Code })
+    if ($otherMaps.Count -gt 0) {
+        Write-Warning "$($package.Path) replaces a package the shipped maps $($otherMaps -join ', ') also use, so it changes them too."
+    }
+}
 foreach ($required in Get-RequiredFiles $Code) {
     if (@($packages | Where-Object { $_.Path -ceq $required }).Count -eq 0) {
         throw "$Files has no $($required.Substring('Packages/'.Length).Replace('/', '\')). Every map needs its package, its editor copy (MapsEd), its sound bank, with at least the win, lose and objective sounds, and its map settings (Textures\$Code-i.utc)."
@@ -266,7 +309,11 @@ try {
         updated     = (Get-Date).ToUniversalTime().ToString('yyyy-MM-dd')
         archive     = [ordered]@{ url = $url; size = (Get-Item -LiteralPath $zipPath).Length; sha256 = Get-Sha256 $zipPath }
         files       = @($packages | ForEach-Object {
-                [ordered]@{ path = $_.Path; size = (Get-Item -LiteralPath $_.Source).Length; sha256 = Get-Sha256 $_.Source }
+                $file = [ordered]@{ path = $_.Path; size = (Get-Item -LiteralPath $_.Source).Length; sha256 = Get-Sha256 $_.Source }
+                if ($isShippedMap -and $shipped.ContainsKey($_.Path)) {
+                    $file.shipped = $shipped[$_.Path].Sha256
+                }
+                $file
             })
     }
     if (Test-Property $map 'playlists') {
@@ -275,7 +322,7 @@ try {
     if (Test-Property $map 'variant') {
         $published.variant = [string]$map.variant
     }
-    $problems = @(Test-MapEntry ([pscustomobject]$published | ConvertTo-Json -Depth 8 | ConvertFrom-Json) $Code $prohibited)
+    $problems = @(Test-MapEntry ([pscustomobject]$published | ConvertTo-Json -Depth 8 | ConvertFrom-Json) $Code $prohibited $isShippedMap)
     if ($problems.Count -gt 0) {
         throw "map.json: $($problems -join '; ')"
     }
@@ -288,6 +335,7 @@ try {
     else {
         New-Release $tag $zipPath $published
     }
+    New-Item -ItemType Directory -Force -Path $mapDir | Out-Null
     Write-Json $published $mapJsonPath
     Write-Host "Published $tag ($url)."
     Publish-Index

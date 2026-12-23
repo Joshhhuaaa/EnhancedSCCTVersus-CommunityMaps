@@ -5,6 +5,8 @@ $RepoRoot = Split-Path $PSScriptRoot -Parent
 $MapsDir = Join-Path $RepoRoot 'maps'
 $IndexPath = Join-Path $RepoRoot 'index.signed'
 $ProhibitedPath = Join-Path $RepoRoot 'prohibited.txt'
+$ShippedFilesPath = Join-Path $RepoRoot 'shipped-files.tsv'
+$ShippedMapsPath = Join-Path $RepoRoot 'shipped-maps.tsv'
 $OfficialPath = Join-Path $RepoRoot 'official.txt'
 $PublicKeyPath = Join-Path $RepoRoot 'signing-key.pub'
 $DefaultKeyPath = Join-Path $env:USERPROFILE '.scct-reloaded\map-index-signing.key'
@@ -61,6 +63,54 @@ function Get-Prohibited {
 # Codes every player installs. Only the repo owners edit official.txt.
 function Get-Official {
     Read-NameList $OfficialPath
+}
+
+# Codes the index marks "official", the field that makes Reloaded install a map for every player: the official maps, and
+# the shipped maps, which every player already has.
+function Get-AutoInstalled {
+    $codes = Get-Official
+    foreach ($code in (Get-ShippedMaps).Keys) {
+        [void]$codes.Add($code)
+    }
+    return , $codes
+}
+
+# Every file Enhanced ships under Packages, by path (Packages/Maps/AquaE.sdc, any case): Size, Sha256, and UsedBy, the
+# shipped maps that import it.
+function Get-ShippedFiles {
+    $shipped = New-Object 'System.Collections.Generic.Dictionary[string,object]' ([StringComparer]::OrdinalIgnoreCase)
+    if (Test-Path -LiteralPath $ShippedFilesPath) {
+        foreach ($line in Get-Content -LiteralPath $ShippedFilesPath) {
+            if (-not $line.Trim() -or $line.StartsWith('#')) {
+                continue
+            }
+            $fields = $line -split "`t"
+            $shipped[$fields[0]] = [pscustomobject]@{
+                Size   = [long]$fields[1]
+                Sha256 = $fields[2]
+                UsedBy = @($fields[3] -split ',' | Where-Object { $_ })
+            }
+        }
+    }
+    return , $shipped
+}
+
+# The maps Enhanced ships that can be updated here, by code: a first map.json for each.
+function Get-ShippedMaps {
+    $maps = New-Object 'System.Collections.Generic.Dictionary[string,object]' ([StringComparer]::Ordinal)
+    foreach ($line in Get-Content -LiteralPath $ShippedMapsPath) {
+        if ($line.Trim() -and -not $line.StartsWith('#')) {
+            $fields = $line -split "`t"
+            $maps[$fields[0]] = [pscustomobject]@{
+                code               = $fields[0]
+                title              = $fields[1]
+                authors            = @('Enhanced SCCT Versus')
+                description        = "$($fields[1]), included with Enhanced SCCT Versus."
+                recommendedPlayers = [int]$fields[2]
+            }
+        }
+    }
+    return , $maps
 }
 
 function Read-MapJson([string]$Path) {
@@ -174,7 +224,12 @@ function ConvertTo-IndexEntry($Map, [bool]$Official, $Preview) {
             sha256 = [string]$Map.archive.sha256
         }
         files       = @($Map.files | ForEach-Object {
-                [ordered]@{ path = [string]$_.path; size = [long]$_.size; sha256 = [string]$_.sha256 }
+                $file = [ordered]@{ path = [string]$_.path; size = [long]$_.size; sha256 = [string]$_.sha256 }
+                # Only on a shipped map's file that replaces one Enhanced ships.
+                if ([string]$_.shipped) {
+                    $file.shipped = [string]$_.shipped
+                }
+                $file
             })
         official    = $Official
         playlists   = @($Map.playlists | Where-Object { $null -ne $_ } | ForEach-Object { [string]$_ })
@@ -192,9 +247,9 @@ function Get-MapFolders {
 }
 
 function Get-IndexEntries {
-    $official = Get-Official
+    $autoInstalled = Get-AutoInstalled
     @(Get-MapFolders | ForEach-Object {
-            ConvertTo-IndexEntry (Read-MapJson (Join-Path $_.FullName 'map.json')) $official.Contains($_.Name) (Get-PreviewEntry $_)
+            ConvertTo-IndexEntry (Read-MapJson (Join-Path $_.FullName 'map.json')) $autoInstalled.Contains($_.Name) (Get-PreviewEntry $_)
         })
 }
 
@@ -248,8 +303,8 @@ function Test-IndexSignature([string]$SignatureHex, [byte[]]$Payload) {
         [System.Security.Cryptography.HashAlgorithmName]::SHA256)
 }
 
-# Problems with one published map.json; empty when it is fine.
-function Test-MapEntry($Map, [string]$FolderName, $Prohibited) {
+# Problems with one published map.json; empty when it is fine. Only a shipped map may use a shipped package's name.
+function Test-MapEntry($Map, [string]$FolderName, $Prohibited, [bool]$IsShippedMap) {
     $problems = New-Object System.Collections.Generic.List[string]
     $code = [string]$Map.code
     if ($code -cne $FolderName) {
@@ -305,11 +360,14 @@ function Test-MapEntry($Map, [string]$FolderName, $Prohibited) {
         if (-not $folder.Searched -and $name -cne $code) {
             $problems.Add("$path must be named $code$($folder.Extension): the game finds it by the map's name")
         }
-        if ($Prohibited.Contains($name)) {
-            $problems.Add("$path uses the name of a package Enhanced ships")
+        if ($Prohibited.Contains($name) -and -not $IsShippedMap) {
+            $problems.Add("$path uses the name of a package Enhanced ships, and only a map in shipped-maps.tsv may replace one")
         }
         if ([long]$file.size -le 0 -or [string]$file.sha256 -notmatch '^[0-9a-f]{64}$') {
             $problems.Add("$path needs size and sha256")
+        }
+        if ((Test-Property $file 'shipped') -and ([string]$file.shipped -notmatch '^[0-9a-f]{64}$' -or -not $IsShippedMap)) {
+            $problems.Add("$path has a shipped hash, which only a shipped map's file that Enhanced ships has")
         }
     }
     foreach ($required in Get-RequiredFiles $code) {
