@@ -7,23 +7,23 @@
                 ],
     "description":  "A 3v3 version of River Mall.",
     "recommendedPlayers":  6,
-    "revision":  2,
+    "revision":  3,
     "updated":  "2026-12-23",
     "archive":  {
-                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/RiveTC-r2/RiveTC-r2.zip",
-                    "size":  11448628,
-                    "sha256":  "b12d6bc92cfab6af85c4bde74ed07e3aeb3b16e0ce2ae93da4f9a67f06e596d4"
+                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/RiveTC-r3/RiveTC-r3.zip",
+                    "size":  11449167,
+                    "sha256":  "636a92bde380b96dcbb614bbdb1ecb88ecef66059836589bf4dbd2e7e0cb775b"
                 },
     "files":  [
                   {
                       "path":  "Packages/Maps/RiveTC.sdc",
-                      "size":  2541821,
-                      "sha256":  "30e8ab77497853bd27e6e1cb873443bfec8044ff0aa32a2e37d4c3434ce73b97"
+                      "size":  2540892,
+                      "sha256":  "579081a00fb9d290c8ffb8bb3d4150a3df3d068b17be497a4d81b25c35b38d81"
                   },
                   {
                       "path":  "Packages/MapsEd/RiveTC.sdc",
-                      "size":  3455155,
-                      "sha256":  "76368c6054d08b087b6ee67f20447b373f711e05d47bf59a37cf31c5cdb75028"
+                      "size":  3457176,
+                      "sha256":  "afee2f0071db531f65b9d1f73e28db21990d46d7ade12c29038be517536933cc"
                   },
                   {
                       "path":  "Packages/Sounds/Amb_RiveTC.uax",
@@ -47,8 +47,8 @@
                   },
                   {
                       "path":  "Packages/Textures/RiveTC-i.utc",
-                      "size":  189526,
-                      "sha256":  "aa4b1b3c54393f0a9972ae76dc9df9b38e6a3eac7311062819e1e97c9d300aa2"
+                      "size":  189523,
+                      "sha256":  "71052a5d0d1a9515b845335effb99142c9cefade104f16a1be61c74e859badb9"
                   }
               ],
     "playlists":  [
