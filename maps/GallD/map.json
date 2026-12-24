@@ -1,0 +1,58 @@
+{
+    "code":  "GallD",
+    "title":  "Gallery",
+    "authors":  [
+                    "spook"
+                ],
+    "description":  "A private art gallery suspected of weapons trafficking is closed for renovations.",
+    "recommendedPlayers":  4,
+    "revision":  1,
+    "updated":  "2026-12-24",
+    "archive":  {
+                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/GallD-r1/GallD-r1.zip",
+                    "size":  32659892,
+                    "sha256":  "2fcd5c0d2ccc48cb33659056386149f5f5961f6e3de61a7dff68dac47df1b0a4"
+                },
+    "files":  [
+                  {
+                      "path":  "Packages/Maps/GallD.sdc",
+                      "size":  2109685,
+                      "sha256":  "b4dd73f7148498c099f4f1af095a585765dbad36c53b0bf706a77ca894f46430"
+                  },
+                  {
+                      "path":  "Packages/MapsEd/GallD.sdc",
+                      "size":  2754422,
+                      "sha256":  "39bb72c732bc7c99539415d00ec15a9c57ad6ed326932a76b57a16fff0b8daf6"
+                  },
+                  {
+                      "path":  "Packages/Sounds/Amb_Gallery.uax",
+                      "size":  7252384,
+                      "sha256":  "564a6717ed7e9ec7c8846c9039fcd2e02aaa581b4f8a004528762ae24753abc3"
+                  },
+                  {
+                      "path":  "Packages/Sounds/GallD.uas",
+                      "size":  8429377,
+                      "sha256":  "356bb2cc35b05a2d54f87fe83f623089c9c19b401df3455e2c4c9131f21b0fb2"
+                  },
+                  {
+                      "path":  "Packages/StaticMeshes/Gallery_STM.usx",
+                      "size":  4060346,
+                      "sha256":  "abd05f19160fef4cfec08995a21a48f96f9f8af62962c42b0e6ed658cfd462be"
+                  },
+                  {
+                      "path":  "Packages/Textures/GallD-i.utc",
+                      "size":  201687,
+                      "sha256":  "39c29eeb28d60a7b83a921bef011cc1a7cb7df82871edb53fd2cc52db3b37966"
+                  },
+                  {
+                      "path":  "Packages/Textures/Gallery_TXT.utx",
+                      "size":  20550167,
+                      "sha256":  "e815fb9004d7944828522ada01da7f6c57ba47cb3e758297e1ae09bd9ce41344"
+                  }
+              ],
+    "playlists":  [
+                      "Extended",
+                      "Merc Deathmatch"
+                  ],
+    "variant":  "spook"
+}
