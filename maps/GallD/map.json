@@ -6,23 +6,23 @@
                 ],
     "description":  "A private art gallery suspected of weapons trafficking is closed for renovations.",
     "recommendedPlayers":  4,
-    "revision":  1,
-    "updated":  "2026-12-24",
+    "revision":  2,
+    "updated":  "2026-12-25",
     "archive":  {
-                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/GallD-r1/GallD-r1.zip",
-                    "size":  32659892,
-                    "sha256":  "2fcd5c0d2ccc48cb33659056386149f5f5961f6e3de61a7dff68dac47df1b0a4"
+                    "url":  "https://github.com/Joshhhuaaa/EnhancedSCCTVersus-CommunityMaps/releases/download/GallD-r2/GallD-r2.zip",
+                    "size":  34228190,
+                    "sha256":  "a1480241b8b4b5b2748258a608d095e5204dbe6b7d998cd44d15802d5e8d82fc"
                 },
     "files":  [
                   {
                       "path":  "Packages/Maps/GallD.sdc",
-                      "size":  2109685,
-                      "sha256":  "b4dd73f7148498c099f4f1af095a585765dbad36c53b0bf706a77ca894f46430"
+                      "size":  2890071,
+                      "sha256":  "ce81bd5e526c889f858e5a12c870be615b74e9216d0dec824bd83544cee8d59a"
                   },
                   {
                       "path":  "Packages/MapsEd/GallD.sdc",
-                      "size":  2754422,
-                      "sha256":  "39bb72c732bc7c99539415d00ec15a9c57ad6ed326932a76b57a16fff0b8daf6"
+                      "size":  3534595,
+                      "sha256":  "bede9904e8294e6b16da387146371054553565c0d148ee1e75efa3d3f02af6fe"
                   },
                   {
                       "path":  "Packages/Sounds/Amb_Gallery.uax",
